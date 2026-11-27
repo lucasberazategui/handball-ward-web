@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Sitio del equipo de handball del Colegio Ward">
+        <title>Handball Colegio Ward - Inicio</title>
+        <link rel="icon" href="fotos/favicon.ico">
+        <link rel="stylesheet" href="styles.css">
+        <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+        <script src="tp-final.js"></script>
+    </head>
+    <body>
+        <header id="cabecera">
+            <div class="header-arriba">
+                <img src="fotos/escudo-ward.png">
+                <div>
+                    <h1>Handball Colegio Ward</h1>
+                    <p>Faro eterno de luz y esplendor</p>
+                </div>
+            </div>
+            <nav id="menu">
+                <ul>
+                    <li><a href="index.html" class="activo">Inicio</a></li>
+                    <li><a href="plantel.html">Plantel</a></li>
+                    <li><a href="tabla.html">Tabla</a></li>
+                    <li><a href="club.html">Club</a></li>
+                    <li><a href="juego.html">Juego</a></li>
+                </ul>
+                <ul id="themeSelector">
+                    <li id="themeButton"><i id="themeIcon" class="material-icons">dark_mode</i></li>
+                </ul>
+            </nav>
+        </header>
+
+        <section class="portada" style="background-image: linear-gradient(to top, rgba(97,7,7,0.96), rgba(128,0,0,0.5) 45%, rgba(0,0,0,0.1)), url('fotos/equipoHoy.jpeg')">
+            <div class="portada-contenido">
+                <h2>HANDBALL WARD</h2>
+                <p>Proyecto académico: sitio del equipo de handball del Colegio Ward</p>
+            </div>
+        </section>
+
+        <section id="contenido">
+            <h2>Elegí una sección</h2>
+            <br>
+            <ul class="menu-secciones">
+                <li>
+                    <a href="plantel.html">Plantel</a>
+                    <p>Jugadores y cuerpo técnico del equipo.</p>
+                </li>
+                <li>
+                    <a href="tabla.html">Tabla de posiciones</a>
+                    <p>Resultados y posiciones del torneo actual.</p>
+                </li>
+                <li>
+                    <a href="club.html">Club</a>
+                    <p>Historia, títulos e información institucional.</p>
+                </li>
+            </ul>
+
+            <hr class="divisor">
+
+            <h3>Goles destacados</h3>
+            <br>
+            <div class="galeria-videos">
+                <video src="videos/gol1.mp4" controls></video>
+                <video src="videos/gol2.mp4" controls></video>
+                <video src="videos/gol3.mp4" controls></video>
+            </div>
+           
+
+            <h3>Fotos del equipo</h3>
+            <br>
+            <div class="carrusel">
+                <button class="carrusel-btn carrusel-prev"><i class="material-icons">chevron_left</i></button>
+                <div class="carrusel-ventana">
+                    <div class="carrusel-pista">
+                        <img src="fotos/foto-partido-1.jpg" alt="Foto partido 1">
+                        <img src="fotos/foto-partido-2.jpg" alt="Foto partido 2">
+                        <img src="fotos/festejos1.jpg" alt="Festejos 1">
+                        <img src="fotos/festejos3.jpg" alt="Festejos 3">
+                        <img src="fotos/equipo1.jpg" alt="Equipo">
+                        <img src="fotos/festejos2.jpg" alt="Festejos 2">
+                    </div>
+                </div>
+                <button class="carrusel-btn carrusel-next"><i class="material-icons">chevron_right</i></button>
+            </div>
+        </section>
+
+        <footer id="pie">
+            <p>Trabajo Final - Sist. de Info. Multimedial 2026</p>
+            <p>Alumno: Lucas Berazategui - Matrícula: 52011864</p>
+        </footer>
+    </body>
+</html>

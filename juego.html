@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Juego de trivia sobre Colegio Ward">
+        <title>Handball Colegio Ward - Juego</title>
+        <link rel="icon" href="fotos/favicon.ico">
+        <link rel="stylesheet" href="styles.css">
+        <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+        <script src="tp-final.js"></script>
+    </head>
+    <body>
+        <header id="cabecera">
+            <div class="header-arriba">
+                <img src="fotos/escudo-ward.png">
+                <div>
+                    <h1><a href="index.html">Handball Colegio Ward</a></h1>
+                    <p>Faro eterno de luz y esplendor</p>
+                </div>
+            </div>
+            <nav id="menu">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="plantel.html">Plantel</a></li>
+                    <li><a href="tabla.html">Tabla</a></li>
+                    <li><a href="club.html">Club</a></li>
+                    <li><a href="juego.html" class="activo">Juego</a></li>
+                </ul>
+                <ul id="themeSelector">
+                    <li id="themeButton"><i id="themeIcon" class="material-icons">dark_mode</i></li>
+                </ul>
+            </nav>
+        </header>
+
+        <section class="portada" style="background-image: linear-gradient(to top, rgba(97,7,7,0.96), rgba(128,0,0,0.5) 45%, rgba(0,0,0,0.1)), url('fotos/festejos1.jpg')">
+            <div class="portada-contenido">
+                <h2>TRIVIA WARD</h2>
+                <p>¿Cuánto sabés sobre el Colegio Ward?</p>
+            </div>
+        </section>
+
+        <section id="contenido">
+            <p>Cada pregunta tiene tres opciones. Arrastrá la correcta al casillero. Cuando termines, presioná <strong>Verificar</strong>.</p>
+            <br>
+
+            <div id="juego-contenedor">
+                <div id="juego-grid"></div>
+
+                <div id="juego-controles">
+                    <button id="juego-btn-verificar">Verificar</button>
+                    <button id="juego-btn-reiniciar">Reiniciar</button>
+                </div>
+
+                <div id="juego-resultado" class="oculto"></div>
+            </div>
+
+            <a href="index.html" class="volver">Volver al inicio</a>
+        </section>
+
+        <footer id="pie">
+            <p>Trabajo Final - Sist. de Info. Multimedial 2026</p>
+            <p>Alumno: Lucas Berazategui - Matrícula: 52011864</p>
+        </footer>
+    </body>
+</html>

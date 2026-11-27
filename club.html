@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Información del club de handball del Colegio Ward">
+        <title>Handball Colegio Ward - Club</title>
+        <link rel="icon" href="fotos/favicon.ico">
+        <link rel="stylesheet" href="styles.css">
+        <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <script src="tp-final.js"></script>
+    </head>
+    <body>
+        <header id="cabecera">
+            <div class="header-arriba">
+                <img src="fotos/escudo-ward.png">
+                <div>
+                    <h1><a href="index.html">Handball Colegio Ward</a></h1>
+                    <p>Faro eterno de luz y esplendor</p>
+                </div>
+            </div>
+            <nav id="menu">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="plantel.html">Plantel</a></li>
+                    <li><a href="tabla.html">Tabla</a></li>
+                    <li><a href="club.html" class="activo">Club</a></li>
+                    <li><a href="juego.html">Juego</a></li>
+                </ul>
+                <ul id="themeSelector">
+                    <li id="themeButton"><i id="themeIcon" class="material-icons">dark_mode</i></li>
+                </ul>
+            </nav>
+        </header>
+
+        <section class="portada" style="background-image: linear-gradient(to top, rgba(97,7,7,0.96), rgba(128,0,0,0.5) 45%, rgba(0,0,0,0.1)), url('fotos/campus.jpg')">
+            <div class="portada-contenido">
+                <h2>EL CLUB</h2>
+                <p>Historia, títulos e información institucional del Colegio Ward</p>
+            </div>
+        </section>
+
+        <section id="contenido">
+            <div class="vista360">
+                <h3>Recorré el club por dentro</h3>
+                <p>Mirá las instalaciones del Colegio Ward con una vista interactiva 360°.</p>
+                <a href="https://studio360.com.ar/ward360/output/index.html" target="_blank" class="boton-360">Ver vista 360° del club</a>
+            </div>
+
+            <h2>Secciónes</h2>
+            <br>
+            <ul class="menu-secciones">
+                <li>
+                    <a href="club/historia.html">Historia</a>
+                    <p>El origen del club y su recorrido a lo largo de los años.</p>
+                </li>
+                <li>
+                    <a href="club/titulos.html">Títulos</a>
+                    <p>Los 14 campeónatos y logros conseguidos por el equipo.</p>
+                </li>
+                <li>
+                    <a href="club/institucional.html">Institucional</a>
+                    <p>Información sobre el Colegio Ward como institución.</p>
+                </li>
+            </ul>
+
+            <hr class="divisor">
+
+            <h3>Más goles</h3>
+            <br>
+            <div class="reproductores-lista">
+                <div class="reproductor-wrapper">
+                    <div class="seccion-reproductor">
+                        <video src="videos/gol4.mp4"></video>
+                        <nav>
+                            <div class="botones-reproductor">
+                                <button class="btn-rep btn-playstop"><i class="icono-playstop material-icons">play_arrow</i></button>
+                                <button class="btn-rep btn-atras"><i class="material-icons">replay_10</i></button>
+                                <button class="btn-rep btn-adelante"><i class="material-icons">forward_10</i></button>
+                                <button class="btn-rep btn-rapido">2x</button>
+                                <button class="btn-rep btn-volmas"><i class="material-icons">volume_up</i></button>
+                                <button class="btn-rep btn-volmenos"><i class="material-icons">volume_down</i></button>
+                                <button class="btn-rep btn-mute"><i class="material-icons">volume_off</i></button>
+                            </div>
+                            <div class="barra-progreso">
+                                <div class="progreso-fill"></div>
+                            </div>
+                        </nav>
+                    </div>
+                </div>
+                <div class="reproductor-wrapper">
+                    <div class="seccion-reproductor">
+                        <video src="videos/gol5.mp4"></video>
+                        <nav>
+                            <div class="botones-reproductor">
+                                <button class="btn-rep btn-playstop"><i class="icono-playstop material-icons">play_arrow</i></button>
+                                <button class="btn-rep btn-atras"><i class="material-icons">replay_10</i></button>
+                                <button class="btn-rep btn-adelante"><i class="material-icons">forward_10</i></button>
+                                <button class="btn-rep btn-rapido">2x</button>
+                                <button class="btn-rep btn-volmas"><i class="material-icons">volume_up</i></button>
+                                <button class="btn-rep btn-volmenos"><i class="material-icons">volume_down</i></button>
+                                <button class="btn-rep btn-mute"><i class="material-icons">volume_off</i></button>
+                            </div>
+                            <div class="barra-progreso">
+                                <div class="progreso-fill"></div>
+                            </div>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+
+            <a href="index.html" class="volver">Volver al inicio</a>
+        </section>
+
+        <footer id="pie">
+            <p>Trabajo Final - Sist. de Info. Multimedial 2026</p>
+            <p>Alumno: Lucas Berazategui - Matrícula: 52011864</p>
+        </footer>
+    </body>
+</html>
