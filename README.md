@@ -2,7 +2,7 @@
 
 Sitio web del equipo de handball del Colegio Ward, desarrollado como Trabajo Final de **Sistemas de Información Multimedial** (Ingeniería en Informática, Universidad de Morón, 2026).
 
-**Ver el sitio:** https://lucascasla02.github.io/handball-ward-web/
+**Ver el sitio:** https://lucasberazategui.github.io/handball-ward-web/
 
 > Proyecto académico. No es el sitio oficial del Colegio Ward.
 
@@ -40,4 +40,4 @@ Descargá o cloná el repositorio y abrí `index.html` en el navegador. No neces
 
 ## Autor
 
-Lucas Berazategui · [LinkedIn](https://www.linkedin.com/in/lucas-berazategui-09452623a) · [GitHub](https://github.com/LucasCasla02)
+Lucas Berazategui · [LinkedIn](https://www.linkedin.com/in/lucasberazategui) · [GitHub](https://github.com/lucasberazategui)
